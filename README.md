@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1091" height="1091" alt="Bandwidth_Monitor_transparent" src="https://github.com/user-attachments/assets/34dba6e3-580d-44c0-a03a-17a813c66c0e" alt="NetPulse Logo" width="160">
+  <img src="https://github.com/user-attachments/assets/34dba6e3-580d-44c0-a03a-17a813c66c0e" alt="NetPulse Logo" width="160">
 </p>
 
 <h1 align="center">📊 NetPulse</h1>
