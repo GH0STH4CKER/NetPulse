@@ -29,9 +29,13 @@
 - **📈 Taskbar Bandwidth Widget**
   - Four switchable visual themes (from the right-click menu):
     - **Windows 11** *(default)* — Flat taskbar-native design that samples your actual Windows taskbar color for halo-free blending, with live download/upload numeric readouts and a slim sparkline.
+    - <img width="250" height="57" alt="Screenshot 2026-12-31 131847" src="https://github.com/user-attachments/assets/1e68e71b-1bf0-4de3-86c6-1d06e1f5683f" />
     - **Neon** — Dark navy grid panel with glowing cyan/amber lines, gradient fill, and a glowing end dot.
+    - <img width="375" height="57" alt="Screenshot 2026-12-31 131853" src="https://github.com/user-attachments/assets/3788b986-20e8-450c-a99b-0e747828f778" />
     - **Terminal** — Dark green matrix-style panel with glowing phosphor green/amber lines.
+    - <img width="375" height="57" alt="Screenshot 2026-12-31 131901" src="https://github.com/user-attachments/assets/2e45e040-bf9e-4c92-9d2a-4461287b76a3" />
     - **Classic** — Fully transparent idle sparkline that adapts to Windows light/dark themes.
+    - <img width="287" height="57" alt="Screenshot 2026-12-31 131816" src="https://github.com/user-attachments/assets/35194add-4df6-48ac-9f1b-156b38c08a16" />
   - Hover to reveal the highlight frame, scale readout, and padlock button.
   - Drag to reposition: snaps and docks to the taskbar (outline indicator) or floats anywhere on screen.
   - Sustained download alert indicator (red dot) with configurable thresholds (`100 KB/s` to `5 MB/s`).
