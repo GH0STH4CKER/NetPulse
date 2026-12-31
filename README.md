@@ -79,8 +79,8 @@
 2. Install the required Python packages:
    - `pip install psutil pywin32 pillow scapy`
 3. *(Optional)* Install [Npcap](https://npcap.com) if you want live packet capture and per-application bandwidth tracking.
-4. *(Optional)* Build a standalone Windows executable with PyInstaller:
-   - `pyinstaller --onefile --noconsole --icon=netpulse.ico netpulse.py`
+4. *(Optional)* Download and run Windows executable :
+   - [`executable`](https://github.com/GH0STH4CKER/NetPulse/releases/tag/v1.2)
 
 ---
 
