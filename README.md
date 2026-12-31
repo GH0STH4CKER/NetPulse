@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/PLATFORM-WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform: Windows">
-  <img src="https://img.shields.io/badge/PYTHON-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.x">
+  <img src="https://img.shields.io/badge/PYTHON-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.13">
   <img src="https://img.shields.io/badge/UI-TKINTER%20%2B%20PILLOW-2ECC71?style=for-the-badge" alt="UI: Tkinter + Pillow">
   <img src="https://img.shields.io/badge/VERSION-1.2-00A8E8?style=for-the-badge" alt="Version: 1.2">
   <img src="https://img.shields.io/badge/CONFIG-LOCAL%20JSON-0B3C5D?style=for-the-badge&logo=json&logoColor=white" alt="Config: Local JSON">
