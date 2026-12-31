@@ -72,8 +72,45 @@
 
 ---
 
+
 ## ⚙️ Installation
 
-1. Install the required Python packages:
-   ```bash
-   pip install psutil pywin32 scapy pillow<img width="1091" height="1091" alt="Bandwidth_Monitor_transparent" src="https://github.com/user-attachments/assets/9d9cf98e-9724-44dd-b07d-d5fec59f1246" />
+1. Clone or download the repository containing `netpulse.py`.
+2. Install the required Python packages:
+   - `pip install psutil pywin32 pillow scapy`
+3. *(Optional)* Install [Npcap](https://npcap.com) if you want live packet capture and per-application bandwidth tracking.
+4. *(Optional)* Build a standalone Windows executable with PyInstaller:
+   - `pyinstaller --onefile --noconsole --icon=netpulse.ico netpulse.py`
+
+---
+
+## 🚀 Usage
+
+Run the script from your terminal:
+
+- `python netpulse.py`
+
+### 🖱️ Widget Controls
+
+| Action | Behavior |
+| :--- | :--- |
+| **Left-click** | Open or close the Inspector window |
+| **Drag** | Move the widget (outline highlight = will dock to taskbar; drop elsewhere to float) |
+| **Padlock icon** *(on hover)* | Lock or unlock widget position (disables dragging while locked; clicking still works) |
+| **Right-click** | Context menu (Open inspector, Dock to taskbar, Lock position, Theme, Red-dot alert threshold, Save/Reset position, Windows data usage settings, Exit) |
+
+---
+
+## 🛠️ Configuration
+
+Settings and widget placement are persisted automatically in your user home directory:
+
+- `~/.netwidget.json` — General settings (selected theme, lock state, alert threshold, auto-capture, inspector window geometry, and blocked firewall executable paths).
+- `~/.netwidget_position.json` — Saved dock/floating widget position, stored separately from general settings.
+
+---
+
+## 🛡️ Permissions
+
+- Standard user privileges are sufficient for bandwidth monitoring, connection viewing, and packet capture (with Npcap configured accordingly).
+- **Administrator privileges are required to block or unblock a process's internet access** via outbound Windows Defender Firewall rules in the **App Firewall** tab. You can use the built-in **Restart as administrator** button directly inside that tab when running without elevation (works for both `netpulse.py` and packaged PyInstaller `.exe` builds).
